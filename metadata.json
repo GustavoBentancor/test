@@ -1,0 +1,5 @@
+{
+  "name": "Sistema de Gestión de Turnos",
+  "description": "Una aplicación web para gestionar turnos de empleados, calendarios, asistencia y reportes para pequeños y medianos comercios.",
+  "requestFramePermissions": []
+}
